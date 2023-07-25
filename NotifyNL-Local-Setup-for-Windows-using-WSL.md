@@ -6,7 +6,7 @@ This guide was written with windows end-users in mind, but should largely work f
 
 I case you are wondering why not to simply run the app in windows itself: while it's probably possible to do so, developing python projects on windows is usually just a hassle to avoid. With WSL we can benefit from the unix-native design of a lot of components that are being used by Notify and connect to them through windows tools like docker and visual studio code.
 
-### 1 Setting up WSL for Windows** (10 min):
+### 1. Setting up WSL for Windows** (10 min):
 1. This guide assumes you use [Terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701) for windows to connect to WSL. Install it through your favourite package manager, the windows store or msi package.
 2. Open "Windows Features" (win key and type). Look for "windows subsystem for Linux" and check the box if necessary. A reboot may be required after this.
 3. Open Terminal (win key "terminal"). This should open a powershell cli for you. 
@@ -23,7 +23,7 @@ You can try to use your own preferred distro instead, but this guide may not wor
 9. Go to Terminal's setting by pressing the chevron next to the poweshell tab(s) you have open and select the default shell to open to be your ubuntu distribution and click 'save'.
 10. Open a new terminal by clicking the '+' icon next to your powershell tab to open a CLI shell to ubuntu. If this does not happen. wrow-wrow.. call me, maybe. 
 
-### 2 Setting up the correct version of Python, AWS CLI tools and PostgeSQL**
+### 2. Setting up the correct version of Python, AWS CLI tools and PostgeSQL**
 This part is hairy because the solution expects some very specific versions of certain packages in order to run. This is where using Linux comes in handy. One important concept to understand is that Python can be installed using different versions at the same time, and Ubuntu as an OS will be using one of those internally.
 1. Check the current version of Python by typing \
 `python --version`
@@ -78,7 +78,7 @@ This shows all services and ports listening for traffic. This should include a l
 `createdb notify` to create an empty notify database \
 `exit` log out of the postgres user.
 
-### 3 Running the projects
+### 3. Running the projects
 1. We'll be running the solution using docker, so make sure you have docker-desktop installed in windows. Use your favourite package manager [or download it here](https://www.docker.com/products/docker-desktop/). You may have to sign out of and sign in windows to have your user be added to the docker for desktop users group. 
 2. To edit code in the projects this guide assumes we'll be using vscode with the [wsl extension installed](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl). If necessary, install these.
 3. Back in the ubuntu CLI, run \

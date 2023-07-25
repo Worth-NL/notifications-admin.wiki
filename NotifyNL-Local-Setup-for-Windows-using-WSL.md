@@ -89,19 +89,18 @@ This shows all services and ports listening for traffic. This should include a l
 6. In the root of both projects create a shell script named `environment.sh` and the following contents
     ```
     export NOTIFY_ENVIRONMENT='development'
-
     export SQLALCHEMY_DATABASE_URI='postgresql://postgres:postgres@host.docker.internal/notify'
-
     export MMG_API_KEY='MMG_API_KEY'
     export FIRETEXT_API_KEY='b5ag8nHnwdZ059oLajrCtxmw'
     export FIRETEXT_INTERNATIONAL_API_KEY='aOwsxr8agBhvTI2zrw'
     export NOTIFICATION_QUEUE_PREFIX='YOUR_OWN_PREFIX'
-
     export FLASK_APP=application.py
     export FLASK_DEBUG=1
     export WERKZEUG_DEBUG_PIN=off
     ```
-    The actual _firebase key_ is incorrect. Ernout has the correct one which will be necessary to send SMS messages. Get it now, or add it here later whenever you want/need to test the sms functionality  
+> NOTE 1: Do not use empty newlines between export commands to avoid such error: `'\r': command not found`
+
+> NOTE 2: The actual _firebase key_ is incorrect. Ernout has the correct one which will be necessary to send SMS messages. Get it now, or add it here later whenever you want/need to test the sms functionality  
 7. `sudo apt update` and `sudo apt install make` to install _make_ (if necessary).
 8. Your Docker integration with WSL might not work yet: \
 Example: \
@@ -117,7 +116,7 @@ Now, you can continue reading. 👍
 and then go to the previously cloned API project folder `cd notifications-api`. \
 Now, start building an API Docker image (its definition is already located in [docker] folder): \
 `sudo make bootstrap-with-docker`
-10. `make make run-migrations-with-docker` to set up the database
+10. `sudo make run-migrations-with-docker` to set up the database
 11. `run-flask-with-docker` to spin up the API Docker container.
 12. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost
 13. Open a new terminal and \

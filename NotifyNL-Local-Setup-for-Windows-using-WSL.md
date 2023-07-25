@@ -60,8 +60,8 @@ and make sure your version has "(python3.9)" at the end.
 `unzip awscliv2.zip` to unzip the AWS package and 
 `sudo ./aws/install` to install it. 
 12. `aws configure` and enter
-12.1. AWS Access Key Id:    `AKIARLUEYY6DIS4J7DZC` 
-12.2. aws_secret_access_key:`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` 
+12.1. AWS Access Key Id:    `` 
+12.2. aws_secret_access_key:`` 
 12.3. region: leave empty (hit [enter])
 12.4. output: leave empty (hit [enter])
 13. run

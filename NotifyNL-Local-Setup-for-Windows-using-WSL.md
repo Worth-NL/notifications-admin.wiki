@@ -56,7 +56,7 @@ Verify the install \
 and make sure your version has "(python3.9)" at the end. 
 10. Next we'll need the AWS CLI tools and add the correct keys to connect to our AWS account in order to be able to send notifications later: \
 `curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
-11. `apt get update && sudo apt install unzip` to install Unzip and Run \
+11. `apt-get update && sudo apt install unzip` to install Unzip and Run \
 `unzip awscliv2.zip` to unzip the AWS package and \
 `sudo ./aws/install` to install it. 
 12. `aws configure` and enter \

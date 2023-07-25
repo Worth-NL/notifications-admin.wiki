@@ -66,7 +66,7 @@ region: leave empty (hit [enter]) \
 output: leave empty (hit [enter])
 13. run \
 `curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc|sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg` to add the gpg for Postgres Package \
-`echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list` to add the older postgres packages \
+`echo "deb http://apt.postgresql.org/pub/repos/apt/ lsb_release -cs -pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list` to add the older postgres packages \
 `sudo apt update` to update the package lists\ 
 `sudo apt install postgresql-11` to install postgress11 and net-tools \
 14. `ss -ntlp` \

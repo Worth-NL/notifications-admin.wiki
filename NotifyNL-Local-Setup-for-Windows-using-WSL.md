@@ -107,8 +107,9 @@ This shows all services and ports listening for traffic. This should include a l
 Example: \
 ![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/24e9df48-f5c6-4c9c-b052-1a6e62363406)
 In this case, the instruction from another step will not work. \
-Go to the link mentioned in the error message and do the following (in your Docker desktop application):
-![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/dde94184-fd8d-43d2-aaa7-4f504401cf50)
+Go to the link mentioned in the error message and do the following (in your Docker desktop application): \
+![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/64613ab6-f306-4918-b10d-26464691f22b) \
+![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/2908ae63-1707-4f66-b712-ac73cda703f7) \
 Result: \
 ![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/8505d6d8-3c86-4cf2-bd8a-b04d5fcfdff4) \
 Now, you can continue reading. 👍

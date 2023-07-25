@@ -115,7 +115,7 @@ Now, you can continue reading. 👍
 9. List files and catalogs from your Ubuntu "~" root directory: `ls` \
 and then go to the previously cloned API project folder `cd notifications-api`. \
 Now, start building an API Docker image (its definition is already located in [docker] folder): \
-`sudo make bootstrap-with-docker`
+`make bootstrap-with-docker`
 10. Do not leave _notifications-api_ folder and run: \
 `make run-migrations-with-docker` to set up the database
 11. `run-flask-with-docker` to spin up the API Docker container

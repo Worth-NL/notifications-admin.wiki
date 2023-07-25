@@ -103,16 +103,25 @@ This shows all services and ports listening for traffic. This should include a l
     ```
     The actual _firebase key_ is incorrect. Ernout has the correct one which will be necessary to send SMS messages. Get it now, or add it here later whenever you want/need to test the sms functionality  
 7. `sudo apt update` and `sudo apt install make` to install _make_ (if necessary).
-8. `make bootstrap-with-docker` to bootstrap the project from the **notifications-api** folder
-9. `make make run-migrations-with-docker` to set up the database
-10. `run-flask-with-docker` to spin up the API Docker container.
-11. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost
-12. Open a new terminal and \
+8. Your Docker integration with WSL might not work yet: \
+Example: \
+![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/24e9df48-f5c6-4c9c-b052-1a6e62363406)
+In this case, the instruction from another step will not work. \
+Go to the link mentioned in the error message and do the following (in your Docker desktop application):
+![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/dde94184-fd8d-43d2-aaa7-4f504401cf50)
+Result: \
+![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/8505d6d8-3c86-4cf2-bd8a-b04d5fcfdff4) \
+Now, you can continue reading. 👍
+9. `make bootstrap-with-docker` to bootstrap the project from the **notifications-api** folder
+10. `make make run-migrations-with-docker` to set up the database
+11. `run-flask-with-docker` to spin up the API Docker container.
+12. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost
+13. Open a new terminal and \
 `make run-celery-with-docker` in the first to start the celery worker docker container
-13. `sudo apt install nvm` to install node version manager, as the admin app will run in nodejs
-14. restart your shell and run \
+14. `sudo apt install nvm` to install node version manager, as the admin app will run in nodejs
+15. restart your shell and run \
 `nvm install 16.14.0` to install the specific version the admin project is built on
-15. navigate to the /notifications-admin folder and \
+16. navigate to the /notifications-admin folder and \
 `make bootstrap` to compile the admin app and \
 `make run-flask` to run the app itself 
-16. you should now have all necessary docker containers running!
+17. you should now have all necessary docker containers running!

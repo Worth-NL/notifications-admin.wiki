@@ -67,8 +67,8 @@ output: leave empty (hit [enter])
 13. run \
 `curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc|sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg` to add the gpg for Postgres Package \
 ``sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list' `` to add the older postgres packages \
-`sudo apt update` to update the package lists\ 
-`sudo apt install postgresql-11` to install postgress11 and net-tools \
+`sudo apt update` to update the package lists 
+`sudo apt install postgresql-11` to install postgress11 and net-tools
 14. `ss -ntlp` \
 This shows all services and ports listening for traffic. This should include a line including `127.0.0.1:5432`. This is the PostgreSQL db listening on port 5432. If it is not running, try \
 `sudo systemctl postgresql start` 
@@ -109,7 +109,7 @@ This shows all services and ports listening for traffic. This should include a l
 11. Check docker desktop back in windows to verify you have a docker container running that exposes itself on localhost
 12. Open a new terminal and \
 `make run-celery-with-docker` in the first to start the celery worker docker container
-13. `sudo apt install nvm`to install node version manager, as the admin app will run in nodejs
+13. `sudo apt install nvm` to install node version manager, as the admin app will run in nodejs
 14. restart your shell and run \
 `nvm install 16.14.0` to install the specific version the admin project is built on
 15. navigate to the /notifications-admin folder and \

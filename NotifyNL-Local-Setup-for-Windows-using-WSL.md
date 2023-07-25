@@ -60,12 +60,10 @@ and make sure your version has "(python3.9)" at the end.
 `unzip awscliv2.zip` to unzip the AWS package and 
 `sudo ./aws/install` to install it. 
 12. `aws configure` and enter
-
-12.1. AWS Access Key Id:     `xxx` 
-12.2. aws_secret_access_key: `xxx` 
-12.3. region: leave empty (hit [enter])
-12.4. output: leave empty (hit [enter])
-
+AWS Access Key Id:     `xxx` 
+aws_secret_access_key: `xxx` 
+region: leave empty (hit [enter])
+output: leave empty (hit [enter])
 13. run
 `curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc|sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg` to add the gpg for Postgres Package
 `echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list` to add the older postgres packages

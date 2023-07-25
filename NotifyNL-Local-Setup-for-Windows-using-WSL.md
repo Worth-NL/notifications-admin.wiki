@@ -102,9 +102,9 @@ This shows all services and ports listening for traffic. This should include a l
     export WERKZEUG_DEBUG_PIN=off
     ```
     The actual _firebase key_ is incorrect. Ernout has the correct one which will be necessary to send SMS messages. Get it now, or add it here later whenever you want/need to test the sms functionality  
-7. `sudo apt update && sudo apt install make` to install make (if necessary).
-8. `make bootstrap-with-docker` to bootstrap the project from the *notifications-api* folder
-9. `make make run-migrations-with-docker` to setup the database
+7. `sudo apt update && sudo apt install make` to install _make_ (if necessary).
+8. `make bootstrap-with-docker` to bootstrap the project from the **notifications-api** folder
+9. `make make run-migrations-with-docker` to set up the database
 10. `run-flask-with-docker` to spin up the API Docker container.
 11. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost
 12. Open a new terminal and \

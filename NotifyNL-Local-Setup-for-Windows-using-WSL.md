@@ -113,7 +113,10 @@ Go to the link mentioned in the error message and do the following (in your Dock
 Result: \
 ![image](https://github.com/Worth-NL/notifications-admin/assets/22969536/8505d6d8-3c86-4cf2-bd8a-b04d5fcfdff4) \
 Now, you can continue reading. 👍
-9. `make bootstrap-with-docker` to bootstrap the project from the **notifications-api** folder
+9. List files and catalogs from your Ubuntu "~" root directory: `ls` \
+and then go to the previously cloned API project folder `cd notifications-api`. \
+Now, start building an API Docker image (its definition is already located in [docker] folder): \
+`sudo make bootstrap-with-docker`
 10. `make make run-migrations-with-docker` to set up the database
 11. `run-flask-with-docker` to spin up the API Docker container.
 12. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost

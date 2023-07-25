@@ -116,8 +116,9 @@ Now, you can continue reading. 👍
 and then go to the previously cloned API project folder `cd notifications-api`. \
 Now, start building an API Docker image (its definition is already located in [docker] folder): \
 `sudo make bootstrap-with-docker`
-10. `sudo make run-migrations-with-docker` to set up the database
-11. `run-flask-with-docker` to spin up the API Docker container.
+10. Do not leave _notifications-api_ folder and run: \
+`make run-migrations-with-docker` to set up the database
+11. `run-flask-with-docker` to spin up the API Docker container
 12. Check the Docker desktop back in Windows to verify you have a Docker container running that exposes itself on localhost
 13. Open a new terminal and \
 `make run-celery-with-docker` in the first to start the celery worker docker container

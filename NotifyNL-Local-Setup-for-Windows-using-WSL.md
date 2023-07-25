@@ -65,16 +65,16 @@ aws_secret_access_key: `xxx` \
 region: leave empty (hit [enter]) \
 output: leave empty (hit [enter])
 13. run \
-`curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc|sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg` to add the gpg for Postgres Package \
-``sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list' `` to add the older postgres packages \
+`curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc|sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/postgresql.gpg` to add the gpg for PostgreSQL Package \
+``sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" >> /etc/apt/sources.list.d/pgdg.list' `` to add the older PostgreSQL packages \
 `sudo apt update` to update the package lists 
-`sudo apt install postgresql-11` to install postgress11 and net-tools
+`sudo apt install postgresql-11` to install PostgreSQL v11 and net-tools
 14. `ss -ntlp` \
 This shows all services and ports listening for traffic. This should include a line including `127.0.0.1:5432`. This is the PostgreSQL db listening on port 5432. If it is not running, try \
 `sudo systemctl postgresql start` 
-15. Postgres comes with a user 'postgres', we should give that user a password: \
+15. PostgreSQL comes with a user 'postgres', we should give that user a password: \
 `sudo su - postgres` to log in as the postgres user \
-`psql -c "alter user postgres with password 'postgres'"` setting postgres' password to 'postgres'. \
+`psql -c "alter user postgres with password 'postgres'"` setting PostgreSQL password to 'postgres'. \
 `createdb notify` to create an empty notify database \
 `exit` log out of the postgres user.
 
